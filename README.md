@@ -15,4 +15,9 @@ Minecraft mod access repository for DieToUpgrade
 b2b1a36b-dc25-411e-81b3-ed2b4b89afda
 <!-- BLUMECORE-YOUTUBER:xCIRZVoBkfzqaJxdBZFr:END -->
 
+# BlumeCore: Parkillerz
+<!-- BLUMECORE-YOUTUBER:N3xsWd7lMDUmH8iPRWtj:START -->
+8f407f29-695d-469c-9be7-68b98acc9007
+<!-- BLUMECORE-YOUTUBER:N3xsWd7lMDUmH8iPRWtj:END -->
+
 <!-- BLUMECORE-MANAGED-END -->
